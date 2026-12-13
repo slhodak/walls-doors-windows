@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Entrance Studies</title>
+<link rel="stylesheet" href="/entrance.css">
+</head>
+<body>
+<main>
+<div class="layout">
+<figure>
+<canvas id="scene" width="1200" height="800" role="img" aria-label="Front elevation with a wood door, a stucco wall, and concrete steps"></canvas>
+<figcaption><span id="caption" aria-live="polite">Stucco · Natural wood · Raw concrete</span><button id="original" type="button" aria-pressed="false">View original</button></figcaption>
+<p id="error" hidden>The entrance image could not be loaded.</p>
+</figure>
+<section class="panel" aria-labelledby="finish-title">
+<div class="panel-heading"><h2 id="finish-title">Materials &amp; finishes</h2><button id="reset" type="button">Reset study</button></div>
+<fieldset><legend>Wall material</legend><div class="choices" id="materials"></div></fieldset>
+<fieldset id="clapboard-options" hidden>
+<legend>Clapboard source</legend>
+<div class="choices" id="clapboard-sources"></div>
+</fieldset>
+<fieldset id="stucco-options">
+<legend>Stucco texture</legend>
+<div class="choices" id="stucco-texture"></div>
+</fieldset>
+<p id="wall-photo-status" role="status" hidden></p>
+<fieldset><legend>Surface to finish</legend><div class="choices" id="surfaces"></div></fieldset>
+<fieldset><legend>Finish</legend>
+<div class="choices" id="finish"></div>
+<p class="note" id="description"></p>
+</fieldset>
+<div id="finish-options" hidden>
+<label class="label" for="color">Finish color</label>
+<div class="color-row"><input type="color" id="color"><div class="choices" id="swatches"></div></div>
+<div id="amount-row" hidden>
+<label class="label" for="amount">Finish strength</label>
+<input id="amount" type="range">
+<div class="strength-scale" aria-hidden="true"><span>Subtle</span><span>Strong</span></div>
+</div>
+</div>
+</section>
+</div>
+</main>
+<script src="/entrance-renderer.js"></script>
+<script src="/entrance-controls.js"></script>
+</body>
+</html>
